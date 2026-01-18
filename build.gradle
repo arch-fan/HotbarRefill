@@ -31,5 +31,7 @@ tasks.withType(JavaCompile).configureEach {
 
 dependencies {
   // Libraries
-  compileOnly name: 'HytaleServer'
+  if (file("libs/HytaleServer.jar").exists()) {
+    compileOnly files("libs/HytaleServer.jar")
+  }
 }
