@@ -1,0 +1,19 @@
+{
+  "Group": "me.archfan",
+  "Name": "HotbarRefill",
+  "Version": "1.0",
+  "Description": "Refill your hotbar with items from your inventory.",
+  "Authors": [
+    {
+      "Name": "arch-fan",
+      "Email": "juanserracines@gmail.com",
+      "Url": "https://archfan.com"
+    }
+  ],
+  "Website": "https://github.com/arch-fan/HotbarRefill",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "me.archfan.HotbarRefill"
+}
